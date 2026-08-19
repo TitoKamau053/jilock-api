@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Environments
+.venv/
+venv/
+__pycache__/
+
+# IDE Configs
+.idea/
+*.iml
